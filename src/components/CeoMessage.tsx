@@ -73,23 +73,23 @@ export default function CeoMessage() {
             {/* Quotation block */}
             <div className="relative pl-6 border-l-4 border-emerald-600 space-y-4 text-slate-700">
               <p className="text-base sm:text-lg italic font-normal leading-relaxed text-slate-800">
-                &ldquo;Reflecting on our journey at Eenzee Pharma fills me with profound gratitude. By the grace of Almighty Allah, what began with a clear purpose has grown into a trusted pharmaceutical partner for livestock farmers, poultry producers, and healthcare providers across Pakistan.&rdquo;
+                &ldquo;Being a Chief Executive of Eenzee Pharma, I optically canvas the progress over the years. By the grace of Al-Mighty ALLAH, I am intensely proud of what we have achieved and even more exhilarated about our prospective for promising future.&rdquo;
               </p>
 
               <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-                Over the years, we have steadily expanded our veterinary therapeutics, feed additives, and essential antibiotics to every major agricultural and urban center in the country. Our growth has been earned through consistent batch quality, honest relationships, and listening closely to the veterinarians and farmers on the ground.
+                We have auspiciously transitioned from a local start up to become venerated organization accumulating business of Veterinary Nutraceuticals, Feed Additives and Antibiotics from across the nation to all cities of Pakistan while earning our client&apos;s trust along the way.
               </p>
 
               {/* Prominent Corporate Motto Highlight Card */}
               <div className="p-5 rounded-2xl bg-gradient-to-r from-emerald-50 via-teal-50/50 to-emerald-50 border-2 border-emerald-500/40 shadow-sm my-4">
-                <p className="text-xs uppercase font-extrabold text-emerald-800 tracking-wider">Our Guiding Principle</p>
+                <p className="text-xs uppercase font-extrabold text-emerald-800 tracking-wider">Our Corporate Motto</p>
                 <p className="text-lg sm:text-xl font-black text-[#1E1B64] mt-1 tracking-wide">
-                  &ldquo;No compromise on quality at any cost.&rdquo;
+                  &ldquo;No compromise on quality at any cost&rdquo;.
                 </p>
               </div>
 
               <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-                As we invest in advanced cGMP facilities and prepare for regional growth, our pledge remains simple: we will continue working with dedication, transparency, and care for every life we touch. In Sha Allah.
+                In future, we will persist to exercise this exuberance and will progress to engender emerging Markets. In Sha Allah.
               </p>
             </div>
 
